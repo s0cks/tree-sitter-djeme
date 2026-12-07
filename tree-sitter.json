@@ -1,0 +1,20 @@
+{
+  "grammars": [
+    {
+      "name": "djeme",
+      "camelcase": "Djeme",
+      "scope": "source.djeme",
+      "path": ".",
+      "file-types": ["djtss"],
+      "highlights": "queries/highlights.scm",
+      "injections": "queries/injections.scm",
+      "folds": "queries/folds.scm",
+      "indents": "queries/indents.scm"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Tree-sitter grammar for Djeme (.djtss)"
+  }
+}
