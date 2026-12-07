@@ -1,0 +1,6 @@
+(define template
+  |||
+    ```sh
+    echo "Hello %(name)s"
+    ```
+  ||| '((name . "world"))
